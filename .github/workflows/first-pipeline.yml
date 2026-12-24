@@ -1,0 +1,13 @@
+name: First Pipeline
+
+on: [push, pull_request]
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Say hello from Linux
+        run: |
+          echo "WASSA NIGGAAAAAARRRRRR THIS IS BRIAN FROM CHONGQING"
+          whoami
+          uname -a
